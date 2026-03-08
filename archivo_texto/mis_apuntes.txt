@@ -1,0 +1,7 @@
+Nombre: Eduardo 
+Apuntes importantes:
+- Los assets son archivos incluidos en la aplicación
+- Se especifican en el archivo pubspec.yaml
+- Se puede acceder a imágenes, archivos de texto, JSON, etc.
+- Usamos rootBundle.loadString() para cargar archivos de texto
+- Las imágenes se cargan con Image.asset() para locales y Image.network() para web
